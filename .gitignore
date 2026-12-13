@@ -1,0 +1,11 @@
+node_modules/
+data/
+*.log
+# Client Secret 과 서명 개인키는 GitHub 에 올리지 않음 (.env.example, README 참고)
+.env
+keys/*.pem
+
+# 발표 자료 (PPT, 가이드)는 저장소에 올리지 않음
+ppt/
+PPT_가이드.md
+*.pptx

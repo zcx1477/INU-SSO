@@ -1,0 +1,97 @@
+[
+  {
+    "name": "[A] 로그인 전: 게시판은 보이지만 \"로그인 안 됨\"",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "[A] 로그인 클릭 → Keycloak 로그인 화면",
+    "ok": true,
+    "detail": "http://localhost:8080/realms/SSO-Demo/protocol/openid-connect/auth"
+  },
+  {
+    "name": "[A] alice 로그인 성공",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "[A] 쿠키: KEYCLOAK_SESSION(Keycloak) + community.sid(HttpOnly)",
+    "ok": true,
+    "detail": "AUTH_SESSION_ID, KEYCLOAK_IDENTITY, KEYCLOAK_SESSION, community.sid"
+  },
+  {
+    "name": "[A] 로그인 사용자로 모임 글 작성",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "[B] 추가 로그인 없이 캘린더 접속 (Keycloak 을 거쳤지만 로그인 화면 없음) ★SSO",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "[B] 커뮤니티와 캘린더의 Keycloak 세션(sid) 이 같음",
+    "ok": true,
+    "detail": "221287e4-6045-4ec7-b984-c4e2fbb96e76"
+  },
+  {
+    "name": "[연동] 커뮤니티가 서명한 일정 → 캘린더가 공개키로 검증 통과",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "[연동] 모임 일정이 캘린더에 추가됨",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "[연동] 일정 내용을 바꾼 토큰 → 서명 검증 실패",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "[B] 로그아웃 → \"로그인 안 됨\"",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "[B] 로그아웃 후 KEYCLOAK_SESSION, calendar.sid 삭제",
+    "ok": true,
+    "detail": "KC_RESTART, AUTH_SESSION_ID, community.sid"
+  },
+  {
+    "name": "[B] 로그아웃 후 캘린더 접근 → 다시 로그인 요구",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "[A] 커뮤니티에서도 로그아웃 → 글쓰기 시 다시 로그인 요구",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "[A] 기존 브라우저에서 다시 로그인",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "[새 브라우저] 커뮤니티 글쓰기 → 로그인 요구",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "[새 브라우저] 캘린더 → 로그인 요구",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "[새 브라우저] bob 로그인 → bob 자신의 캘린더 (alice 일정 안 보임)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "[연동] alice 에게 발급된 토큰을 bob 이 쓰면 거부 (받는 사람 불일치)",
+    "ok": true,
+    "detail": ""
+  }
+]

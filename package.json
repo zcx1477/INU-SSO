@@ -1,0 +1,21 @@
+{
+  "name": "sso-community-calendar",
+  "version": "1.0.0",
+  "description": "Keycloak SSO 과제 - 커뮤니티(A) / 일정 캘린더(B)",
+  "private": true,
+  "scripts": {
+    "start:a": "node community/server.js",
+    "start:b": "node calendar/server.js",
+    "setup": "node test/keycloak-setup.js",
+    "test": "node test/sso-test.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}
